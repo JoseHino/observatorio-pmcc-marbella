@@ -418,5 +418,11 @@
 "phev": 39,
 "hev": 127,
 "combustion": 207
+},
+"2026-11": {
+"bev": 39,
+"phev": 29,
+"hev": 118,
+"combustion": 191
 }
 }
